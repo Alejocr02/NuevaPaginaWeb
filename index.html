@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedTech Store - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <div class="logo">
+                    <img src="logo.png" alt="RedTech Logo">
+                </div>
+                <span class="logo-title" style="color:#b30000;">RedTech Store</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="banner" style="position:relative;overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=80" alt="Banner Mandos Gamer" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;filter:brightness(0.55);">
+        <div class="banner-content" style="position:relative;z-index:1;">
+            <h1>¡Bienvenido a RedTech!</h1>
+            <p>Descubre las mejores ofertas en tecnología y participa en nuestros eventos exclusivos.</p>
+            <a href="tienda.html" class="btn">Ver Tienda</a>
+        </div>
+    </section>
+    <section class="banner-gaming">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80" alt="Portada Gaming" class="banner-gaming-img">
+        <div class="banner-gaming-content">
+            <h2>Zona Gaming</h2>
+            <p>Potencia tu experiencia con los mejores productos y accesorios para gamers.</p>
+        </div>
+    </section>
+    <section class="destacados">
+        <h2>Productos Destacados</h2>
+        <div class="tienda-grid">
+            <div class="producto-card" data-categoria="perifericos" data-marca="logitech">
+                <img src="https://resource.logitechg.com/w_800,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502-hero/g502-hero-gallery-1.png" alt="Mouse Logitech G502" class="producto-img">
+                <h3>Mouse Gamer Logitech G502</h3>
+                <p>Alta precisión, RGB, 11 botones programables.</p>
+                <span>$49</span>
+                <button class="btn add-cart">Agregar al carrito</button>
+            </div>
+            <div class="producto-card" data-categoria="audio" data-marca="razer">
+                <img src="https://assets2.razerzone.com/images/pnx.assets/6e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e/kraken-x-gallery-01.png" alt="Headset Razer Kraken X" class="producto-img">
+                <h3>Headset Razer Kraken X</h3>
+                <p>Ligero, micrófono flexible, sonido 7.1.</p>
+                <span>$59</span>
+                <button class="btn add-cart">Agregar al carrito</button>
+            </div>
+            <div class="producto-card" data-categoria="sillas" data-marca="corsair">
+                <img src="https://www.corsair.com/medias/sys_master/images/images/hb1/hb0/9649648572446/CF-9010031-WW-Gallery-T3-RUSH-01.png" alt="Silla Corsair T3 Rush" class="producto-img">
+                <h3>Silla Corsair T3 Rush</h3>
+                <p>Material transpirable, respaldo reclinable.</p>
+                <span>$349</span>
+                <button class="btn add-cart">Agregar al carrito</button>
+            </div>
+            <div class="producto-card" data-categoria="monitores" data-marca="asus">
+                <img src="https://dlcdnwebimgs.asus.com/gain/8e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e/w800" alt="Monitor ASUS ROG Swift PG259QN" class="producto-img">
+                <h3>Monitor ASUS ROG Swift PG259QN</h3>
+                <p>24.5", 360Hz, 1ms, G-Sync.</p>
+                <span>$599</span>
+                <button class="btn add-cart">Agregar al carrito</button>
+            </div>
+            <div class="producto-card" data-categoria="componentes" data-marca="logitech">
+                <img src="https://resource.logitech.com/w_800,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/c920/gallery/c920-gallery-1.png" alt="Webcam Logitech C920" class="producto-img">
+                <h3>Webcam Logitech C920</h3>
+                <p>Full HD 1080p, micrófono estéreo.</p>
+                <span>$89</span>
+                <button class="btn add-cart">Agregar al carrito</button>
+            </div>
+        </div>
+    </section>
+    <section class="eventos-home">
+        <h2>Próximos Eventos</h2>
+        <div class="evento-card">
+            <h3>Evento Gaming 2025</h3>
+            <p>Compite y gana premios increíbles. 15 de Agosto.</p>
+        </div>
+        <div class="evento-card">
+            <h3>Ofertas de Aniversario</h3>
+            <p>Descuentos especiales por tiempo limitado.</p>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 RedTech Store. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <style>
+    .producto-img {
+        width: 100%;
+        max-width: 180px;
+        height: 120px;
+        object-fit: contain;
+        margin-bottom: 1rem;
+        display: block;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(179,0,0,0.07);
+    }
+    </style>
+</body>
+</html>

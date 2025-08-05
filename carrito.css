@@ -1,0 +1,271 @@
+@import url('style.css');
+
+/* Banner de carrito similar al de inicio */
+.banner {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    padding: 2.5rem 1rem 2rem 1rem;
+    text-align: center;
+    border-radius: 0 0 32px 32px;
+    box-shadow: 0 8px 32px rgba(179,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tarjetas de producto en carrito */
+.carrito-producto {
+    background: linear-gradient(135deg, #fff 70%, #ffeaea 100%);
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.10), 0 1.5px 0 #ff6666 inset;
+    border: 1.5px solid #ff6666;
+    padding: 1rem 0.7rem 0.8rem 0.7rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    font-size: 0.97rem;
+    position: relative;
+    transition: box-shadow 0.2s, transform 0.18s;
+    overflow: hidden;
+    margin-bottom: 1.2rem;
+}
+.carrito-producto:hover {
+    box-shadow: 0 8px 32px rgba(179,0,0,0.18);
+    transform: translateY(-2px) scale(1.015);
+    border-color: #b30000;
+}
+
+/* Botón de eliminar producto */
+.carrito-producto .btn {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.97rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+    z-index: 1;
+}
+.carrito-producto .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(179,0,0,0.13);
+}
+
+/* Footer igual al de inicio */
+.footer-content {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    text-align: center;
+    padding: 1.3rem 0 1.1rem 0;
+    font-size: 1.08rem;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 1px;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 -2px 16px rgba(179,0,0,0.10);
+    margin-top: 2.5rem;
+}
+/* --- Carrito Page Layout Mejorado --- */
+.carrito {
+    max-width: 950px;
+    margin: 3.5rem auto 2.5rem auto;
+    background: linear-gradient(120deg, #fff 70%, #ffeaea 100%);
+    border-radius: 28px;
+    box-shadow: 0 4px 32px rgba(179,0,0,0.10);
+    padding: 2.5rem 2rem 2rem 2rem;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+.carrito h2 {
+    font-size: 2.2rem;
+    color: #b30000;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(179,0,0,0.08);
+}
+#carrito-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.1rem 1.1rem;
+    margin-bottom: 2.5rem;
+}
+.producto-card {
+    background: linear-gradient(135deg, #fff 70%, #ffeaea 100%);
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.10), 0 1.5px 0 #ff6666 inset;
+    border: 1.5px solid #ff6666;
+    padding: 1rem 0.7rem 0.8rem 0.7rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.97rem;
+    position: relative;
+    transition: box-shadow 0.2s, transform 0.18s;
+    overflow: hidden;
+    min-height: 170px;
+    max-width: 220px;
+}
+.producto-card::before {
+    content: '';
+    position: absolute;
+    top: -30px; left: -30px;
+    width: 60px; height: 60px;
+    background: radial-gradient(circle, #ff6666 0%, transparent 70%);
+    opacity: 0.13;
+    z-index: 0;
+}
+.producto-card:hover {
+    box-shadow: 0 8px 32px rgba(179,0,0,0.18);
+    transform: translateY(-4px) scale(1.025);
+    border-color: #b30000;
+}
+.producto-img {
+    width: 100%;
+    max-width: 80px;
+    height: 48px;
+    object-fit: contain;
+    margin-bottom: 0.3rem;
+    border-radius: 7px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(179,0,0,0.07);
+    z-index: 1;
+}
+.producto-card h3 {
+    font-size: 1.08rem;
+    color: #b30000;
+    margin-bottom: 0.2rem;
+    text-align: center;
+    font-weight: 700;
+    z-index: 1;
+}
+.producto-card p {
+    font-size: 0.97rem;
+    color: #444;
+    margin-bottom: 0.1rem;
+    text-align: center;
+    z-index: 1;
+}
+.producto-card span {
+    font-size: 1.05rem;
+    color: #b30000;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    z-index: 1;
+}
+.producto-card .btn {
+    margin-top: auto;
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.97rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+    z-index: 1;
+}
+.producto-card .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(179,0,0,0.13);
+}
+.carrito-total {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2.5rem;
+    background: rgba(255,102,102,0.10);
+    border-radius: 18px;
+    padding: 1.2rem 2.2rem;
+    box-shadow: 0 2px 12px rgba(179,0,0,0.07);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #b30000;
+    margin-top: 1.5rem;
+}
+.carrito-total .btn {
+    background: #b30000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.7rem 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-left: 1.5rem;
+    transition: background 0.2s;
+}
+.carrito-total .btn:hover {
+    background: #ff6666;
+}
+/* Footer moderno y tipografía mejorada */
+.footer-content {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    text-align: center;
+    padding: 1.3rem 0 1.1rem 0;
+    font-size: 1.08rem;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 1px;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 -2px 16px rgba(179,0,0,0.10);
+    margin-top: 2.5rem;
+}
+.footer-content p {
+    margin: 0;
+    font-weight: 500;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.10);
+    letter-spacing: 1.2px;
+}
+
+/* Mejora de tipografía general */
+body, .carrito h2, .carrito-total, .producto-card h3, .producto-card p, .producto-card span, .btn {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 0.5px;
+    font-smooth: always;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+@media (max-width: 900px) {
+    .carrito {
+        padding: 1.2rem 0.5rem 1.5rem 0.5rem;
+    }
+    #carrito-lista {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 0.7rem 0.7rem;
+    }
+    .carrito-total {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 1.2rem;
+        padding: 1rem 1.2rem;
+    }
+}
+@media (max-width: 600px) {
+    .carrito {
+        padding: 0.5rem 0.1rem 1rem 0.1rem;
+        border-radius: 0;
+    }
+    #carrito-lista {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.4rem 0.4rem;
+    }
+    .carrito-total {
+        font-size: 1.05rem;
+        padding: 0.7rem 0.5rem;
+        border-radius: 0;
+    }
+}

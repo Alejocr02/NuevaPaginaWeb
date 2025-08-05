@@ -1,0 +1,159 @@
+@import url('style.css');
+
+/* Banner de contacto similar al de inicio */
+.banner {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    padding: 2.5rem 1rem 2rem 1rem;
+    text-align: center;
+    border-radius: 0 0 32px 32px;
+    box-shadow: 0 8px 32px rgba(179,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Formulario de contacto */
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    align-items: center;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    max-width: 420px;
+    padding: 0.7rem 1.2rem;
+    border-radius: 12px;
+    border: 1.5px solid #ff6666;
+    background: #fff;
+    font-size: 1rem;
+    color: #b30000;
+    outline: none;
+    transition: border 0.2s;
+    box-shadow: 0 1px 6px rgba(179,0,0,0.07);
+    resize: none;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+    border: 1.5px solid #b30000;
+}
+.contact-form textarea {
+    min-height: 90px;
+    max-height: 220px;
+}
+.contact-form .btn {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.7rem 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+    cursor: pointer;
+}
+.contact-form .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+}
+
+/* Footer igual al de inicio */
+.footer-content {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    text-align: center;
+    padding: 1.3rem 0 1.1rem 0;
+    font-size: 1.08rem;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 1px;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 -2px 16px rgba(179,0,0,0.10);
+    margin-top: 2.5rem;
+}
+
+/* Contacto moderno y visualmente atractivo */
+.contacto {
+    max-width: 600px;
+    margin: 3rem auto 2.5rem auto;
+    background: linear-gradient(120deg, #fff 70%, #ffeaea 100%);
+    border-radius: 22px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.08);
+    padding: 2.2rem 2.2rem 1.5rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+.contacto h2 {
+    color: #b30000;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(179,0,0,0.08);
+}
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    align-items: center;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    max-width: 420px;
+    padding: 0.7rem 1.2rem;
+    border-radius: 12px;
+    border: 1.5px solid #ff6666;
+    background: #fff;
+    font-size: 1rem;
+    color: #b30000;
+    outline: none;
+    transition: border 0.2s;
+    box-shadow: 0 1px 6px rgba(179,0,0,0.07);
+    resize: none;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+    border: 1.5px solid #b30000;
+}
+.contact-form textarea {
+    min-height: 90px;
+    max-height: 220px;
+}
+.contact-form .btn {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.7rem 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+    cursor: pointer;
+}
+.contact-form .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+}
+@media (max-width: 700px) {
+    .contacto {
+        padding: 1.2rem 0.5rem 1rem 0.5rem;
+    }
+    .contact-form input, .contact-form textarea {
+        max-width: 98vw;
+    }
+}
+@media (max-width: 500px) {
+    .contacto {
+        padding: 0.5rem 0.1rem 0.5rem 0.1rem;
+        border-radius: 0;
+    }
+}

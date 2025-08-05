@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedTech Store - Carrito</title>
+    <link rel="stylesheet" href="carrito.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <div class="logo">
+                    <img src="logo.png" alt="RedTech Logo">
+                </div>
+                <span class="logo-title" style="color:#b30000;">RedTech Store</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="carrito" id="carrito">
+        <h2>Tu Carrito</h2>
+        <div id="carrito-lista">
+            <!-- Productos del carrito generados por JS -->
+        </div>
+        <div class="carrito-total">
+            <span>Total: $<span id="carrito-total">0</span></span>
+            <button class="btn" id="vaciar-carrito">Vaciar Carrito</button>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 RedTech Store. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="carrito.js"></script>
+</body>
+</html>

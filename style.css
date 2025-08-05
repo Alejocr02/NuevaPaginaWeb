@@ -1,0 +1,606 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #fff 60%, #ffeaea 100%);
+    color: #222;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+header {
+    background: #fff;
+    color: #b30000;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.10);
+    border-radius: 0 0 32px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    margin-bottom: 2.5rem;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 3rem;
+    border-radius: 0 0 32px 32px;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(179,0,0,0.10);
+    margin-bottom: 0.5rem;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    background: #b30000;
+    border-radius: 50%;
+    box-shadow: 0 2px 12px rgba(179,0,0,0.10);
+    overflow: hidden;
+}
+.logo img {
+    height: 62px;
+    width: 62px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 8px #b3000033);
+    background: transparent;
+    margin: 0 auto;
+    display: block;
+}
+.logo-title {
+    color: #b30000;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-shadow: 0 2px 8px rgba(179,0,0,0.08);
+    line-height: 1;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.7rem;
+    font-size: 1.13rem;
+}
+/* Botones del header solo con texto iluminado al pasar el mouse o si están activos */
+.nav-links a {
+    color: #b30000;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 0.5rem 1.4rem;
+    border-radius: 18px;
+    border: none;
+    background: transparent;
+    transition: color 0.2s, text-shadow 0.2s;
+    box-shadow: none;
+    position: relative;
+    overflow: hidden;
+}
+.nav-links a:hover,
+.nav-links a.active,
+.nav-links a[data-active="true"] {
+    color: #b30000;
+    background: transparent;
+    text-shadow: 0 0 12px #ff6666cc, 0 2px 8px #b3000033;
+    z-index: 1;
+}
+.banner {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    padding: 2.5rem 1rem 2rem 1rem;
+    text-align: center;
+    border-radius: 0 0 32px 32px;
+    box-shadow: 0 8px 32px rgba(179,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.banner-content {
+    z-index: 2;
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+.banner-content h1 {
+    font-size: 2.1rem;
+    margin-bottom: 0.7rem;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.banner-content p {
+    font-size: 1.05rem;
+    margin-bottom: 1.1rem;
+    color: #ffeaea;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.10);
+}
+.banner .btn {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 18px;
+    padding: 1rem 2.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 24px #b3000033, 0 1.5px 8px #ff666633;
+    text-transform: uppercase;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.15s;
+    position: relative;
+    overflow: hidden;
+    outline: none;
+}
+.banner .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+    box-shadow: 0 0 32px 8px #ff6666cc, 0 8px 32px #b3000033;
+    color: #fff;
+    transform: scale(1.05);
+}
+.banner-gaming {
+    position: relative;
+    margin: 3rem auto 3rem auto;
+    max-width: 1100px;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 4px 32px rgba(179,0,0,0.13);
+    border: 2.5px solid #ff6666;
+    background: linear-gradient(120deg, rgba(255,102,102,0.10) 0%, rgba(255,255,255,0.8) 100%);
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+.banner-gaming-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    filter: brightness(0.7);
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    z-index: 1;
+}
+.banner-gaming-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-align: center;
+    background: rgba(179,0,0,0.55);
+    padding: 2.5rem 3.5rem;
+    border-radius: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.13);
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.tienda {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 2.5rem 2rem;
+    background: rgba(255,255,255,0.97);
+    border-radius: 28px;
+    box-shadow: 0 4px 32px rgba(179,0,0,0.09);
+}
+.tienda h2 {
+    color: #b30000;
+    margin-bottom: 2.5rem;
+    text-align: center;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+.tienda-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+    justify-items: center;
+    align-items: stretch;
+    margin-top: 2rem;
+}
+/* Tarjetas de producto con diseño moderno y visual atractivo */
+.producto-card {
+    background: linear-gradient(135deg, #fff 70%, #ffeaea 100%);
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.10), 0 1.5px 0 #ff6666 inset;
+    border: 1.5px solid #ff6666;
+    padding: 1rem 0.7rem 0.8rem 0.7rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.97rem;
+    position: relative;
+    transition: box-shadow 0.2s, transform 0.18s;
+    overflow: hidden;
+}
+.producto-card:hover {
+    box-shadow: 0 8px 32px rgba(179,0,0,0.18);
+    transform: translateY(-4px) scale(1.025);
+    border-color: #b30000;
+}
+.producto-img {
+    width: 100%;
+    max-width: 100px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 0.4rem;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(179,0,0,0.07);
+    z-index: 1;
+}
+.producto-card h3 {
+    font-size: 1.08rem;
+    color: #b30000;
+    margin-bottom: 0.2rem;
+    text-align: center;
+    font-weight: 700;
+    z-index: 1;
+}
+.producto-card p {
+    font-size: 0.97rem;
+    color: #444;
+    margin-bottom: 0.1rem;
+    text-align: center;
+    z-index: 1;
+}
+.producto-card span {
+    font-size: 1.05rem;
+    color: #b30000;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    z-index: 1;
+}
+.producto-card .btn {
+    margin-top: auto;
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.97rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+    z-index: 1;
+}
+.producto-card .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(179,0,0,0.13);
+}
+/* Etiqueta de oferta opcional */
+.producto-card .oferta-label {
+    position: absolute;
+    top: 10px; left: 10px;
+    background: #b30000;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: bold;
+    padding: 0.18rem 0.7rem;
+    border-radius: 10px;
+    z-index: 2;
+    letter-spacing: 1px;
+    box-shadow: 0 1px 6px rgba(179,0,0,0.10);
+}
+
+/* Footer moderno y tipografía mejorada */
+.footer-content {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    text-align: center;
+    padding: 1.3rem 0 1.1rem 0;
+    font-size: 1.08rem;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 1px;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 -2px 16px rgba(179,0,0,0.10);
+    margin-top: 2.5rem;
+}
+.footer-content p {
+    margin: 0;
+    font-weight: 500;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.10);
+    letter-spacing: 1.2px;
+}
+
+/* Mejora de tipografía general */
+body, h1, h2, h3, h4, h5, h6, .carrito h2, .carrito-total, .producto-card h3, .producto-card p, .producto-card span, .btn {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 0.5px;
+    font-smooth: always;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Filtros de tienda con diseño moderno */
+.filtros-tienda {
+    background: linear-gradient(90deg, #fff 70%, #ffeaea 100%);
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.08);
+    padding: 1.5rem 2.2rem 1.2rem 2.2rem;
+    max-width: 1100px;
+    margin: 2.5rem auto 2.5rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+#form-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem 2.2rem;
+    align-items: flex-end;
+    justify-content: center;
+}
+.filtro-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    min-width: 160px;
+}
+.filtro-item label {
+    font-size: 1rem;
+    color: #b30000;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+    letter-spacing: 0.5px;
+}
+.filtro-item input, .filtro-item select {
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    border: 1.5px solid #ff6666;
+    background: #fff;
+    font-size: 1rem;
+    color: #b30000;
+    outline: none;
+    transition: border 0.2s;
+    box-shadow: 0 1px 6px rgba(179,0,0,0.07);
+}
+.filtro-item input:focus, .filtro-item select:focus {
+    border: 1.5px solid #b30000;
+}
+#limpiar-filtros.btn {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.6rem 1.3rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-left: 1.5rem;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+}
+#limpiar-filtros.btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+}
+/* Sección de eventos-home mejorada en inicio */
+.eventos-home {
+    max-width: 950px;
+    margin: 2.5rem auto 2.5rem auto;
+    background: linear-gradient(120deg, #fff 70%, #ffeaea 100%);
+    border-radius: 22px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.08);
+    padding: 2.2rem 2.2rem 1.5rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.7rem;
+}
+.eventos-home h2 {
+    color: #b30000;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(179,0,0,0.08);
+}
+.evento-card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(179,0,0,0.07);
+    padding: 1.2rem 1.5rem;
+    margin: 0 auto 0 auto;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    border-left: 5px solid #b30000;
+    position: relative;
+    transition: box-shadow 0.2s, transform 0.18s;
+}
+.evento-card:hover {
+    box-shadow: 0 8px 32px rgba(179,0,0,0.13);
+    transform: translateY(-2px) scale(1.015);
+}
+.evento-card h3 {
+    color: #b30000;
+    font-size: 1.18rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+    text-align: center;
+}
+.evento-card p {
+    color: #444;
+    font-size: 1.05rem;
+    text-align: center;
+    margin-bottom: 0.1rem;
+}
+/* Contacto moderno y visualmente atractivo */
+.contacto {
+    max-width: 600px;
+    margin: 3rem auto 2.5rem auto;
+    background: linear-gradient(120deg, #fff 70%, #ffeaea 100%);
+    border-radius: 22px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.08);
+    padding: 2.2rem 2.2rem 1.5rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+.contacto h2 {
+    color: #b30000;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(179,0,0,0.08);
+}
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    align-items: center;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    max-width: 420px;
+    padding: 0.7rem 1.2rem;
+    border-radius: 12px;
+    border: 1.5px solid #ff6666;
+    background: #fff;
+    font-size: 1rem;
+    color: #b30000;
+    outline: none;
+    transition: border 0.2s;
+    box-shadow: 0 1px 6px rgba(179,0,0,0.07);
+    resize: none;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+    border: 1.5px solid #b30000;
+}
+.contact-form textarea {
+    min-height: 90px;
+    max-height: 220px;
+}
+.contact-form .btn {
+    background: linear-gradient(90deg, #b30000 60%, #ff6666 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.7rem 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+    box-shadow: 0 1.5px 8px rgba(179,0,0,0.07);
+    cursor: pointer;
+}
+.contact-form .btn:hover {
+    background: linear-gradient(90deg, #ff6666 60%, #b30000 100%);
+}
+/* Sección Productos Destacados mejorada */
+.destacados {
+    max-width: 1100px;
+    margin: 2.5rem auto 2.5rem auto;
+    background: linear-gradient(120deg, #fff 70%, #ffeaea 100%);
+    border-radius: 22px;
+    box-shadow: 0 2px 16px rgba(179,0,0,0.08);
+    padding: 2.2rem 2.2rem 1.5rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.7rem;
+}
+.destacados h2 {
+    color: #b30000;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(179,0,0,0.08);
+}
+.destacados .tienda-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.1rem 1.1rem;
+    width: 100%;
+    margin-bottom: 0;
+}
+@media (max-width: 900px) {
+    .filtros-tienda {
+        padding: 1rem 0.5rem 1rem 0.5rem;
+    }
+    #form-filtros {
+        gap: 0.7rem 1.2rem;
+    }
+    .filtro-item {
+        min-width: 120px;
+    }
+    .eventos-home {
+        padding: 1.2rem 0.5rem 1rem 0.5rem;
+    }
+    .evento-card {
+        padding: 0.8rem 0.7rem;
+        max-width: 98vw;
+    }
+    .destacados {
+        padding: 1.2rem 0.5rem 1rem 0.5rem;
+    }
+    .destacados .tienda-grid {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 0.7rem 0.7rem;
+    }
+}
+@media (max-width: 600px) {
+    .filtros-tienda {
+        padding: 0.5rem 0.1rem 0.5rem 0.1rem;
+        border-radius: 0;
+    }
+    #form-filtros {
+        flex-direction: column;
+        gap: 0.7rem 0;
+        align-items: stretch;
+    }
+    .filtro-item {
+        min-width: 100px;
+    }
+    .eventos-home {
+        padding: 0.5rem 0.1rem 0.5rem 0.1rem;
+        border-radius: 0;
+    }
+    .evento-card {
+        padding: 0.5rem 0.2rem;
+        border-radius: 0;
+    }
+    .destacados {
+        padding: 0.5rem 0.1rem 0.5rem 0.1rem;
+        border-radius: 0;
+    }
+    .destacados .tienda-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.4rem 0.4rem;
+    }
+}
+@media (max-width: 700px) {
+    .contacto {
+        padding: 1.2rem 0.5rem 1rem 0.5rem;
+    }
+    .contact-form input, .contact-form textarea {
+        max-width: 98vw;
+    }
+}
+@media (max-width: 500px) {
+    .contacto {
+        padding: 0.5rem 0.1rem 0.5rem 0.1rem;
+        border-radius: 0;
+    }
+}
